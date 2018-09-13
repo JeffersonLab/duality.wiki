@@ -1,3 +1,3 @@
 Welcome to the duality wiki!
 
-[[091318|091318.md]] 
+[[091318|https://github.com/JeffersonLab/duality/wiki/091318]] 
