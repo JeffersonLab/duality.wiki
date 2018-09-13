@@ -1,3 +1,3 @@
 Welcome to the duality wiki!
 
-[[/gallery/csi_03.png|ALT TEXT]]
+[[/duality/gallery/csi_03.png|ALT TEXT]]
