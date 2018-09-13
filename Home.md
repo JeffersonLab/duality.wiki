@@ -4,7 +4,7 @@ duality logs:
 
 references:
 
-- [[1|https://arxiv.org/pdf/hep-ph/9712415.pdf]]: F2ALLM fit reference
+[[1|https://arxiv.org/pdf/hep-ph/9712415.pdf]]: F2ALLM fit 
 
 
 
