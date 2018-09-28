@@ -1,6 +1,7 @@
 duality logs:
 
-[[091318|https://github.com/JeffersonLab/duality/wiki/091318]] Simona's F2p 
+[[091318|https://github.com/JeffersonLab/duality/wiki/091318]] S. Malace F2p plots 
+[[092818|https://github.com/JeffersonLab/duality/wiki/092818]] N. Sato TMC at large X
 
 references:
 
